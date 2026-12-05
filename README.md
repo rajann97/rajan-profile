@@ -25,3 +25,15 @@ Then visit `http://127.0.0.1:8000`.
 - Replace `rajan.jpg` in the project root with your own photo, keeping the same filename.
 - Update social profile links and email inside `index.html`.
 - Update projects and education text before publishing.
+
+rajan_portfolio/
+│
+├── app.py
+├── requirements.txt
+├── index.html
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── main.js
+└── rajan.jpg
