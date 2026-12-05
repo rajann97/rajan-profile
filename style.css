@@ -1,0 +1,15 @@
+/* Rajan portfolio supplemental styles — responsive across devices */
+:root { color-scheme: dark; }
+* { -webkit-tap-highlight-color: transparent; }
+a, button { touch-action: manipulation; }
+a:focus-visible, button:focus-visible {
+  outline: 3px solid var(--cyan, #61e4d2);
+  outline-offset: 4px;
+}
+.navlinks a { padding: 7px 0; }
+.hero-card, .card, .contact-card { box-shadow: 0 12px 38px rgba(0,0,0,.12); }
+img { height: auto; }
+@media (max-width: 420px) {
+  .clock-time { overflow-wrap: anywhere; }
+  .project-links { flex-wrap: wrap; }
+}
