@@ -1,2 +1,7 @@
 Flask
- gunicorn
+Flask-SQLAlchemy
+Flask-WTF
+Flask-Limiter
+python-dotenv
+gunicorn
+
