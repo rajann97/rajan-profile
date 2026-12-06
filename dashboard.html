@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Rajan Portfolio</title>
+</head>
+<body>
+    <h1>Rajan Portfolio Dashboard</h1>
+
+    <form action="{{ url_for('logout') }}" method="POST">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <button type="submit">Logout</button>
+    </form>
+
+    <h2>Projects ({{ projects|length }})</h2>
+
+    {% for project in projects %}
+        <article>
+            <h3>{{ project.title }}</h3>
+            <p>{{ project.description }}</p>
+            <p>{{ project.technologies }}</p>
+        </article>
+    {% else %}
+        <p>No projects added yet.</p>
+    {% endfor %}
+
+    <h2>Messages ({{ messages|length }})</h2>
+
+    {% for message in messages %}
+        <article>
+            <h3>{{ message.subject }}</h3>
+            <p>From: {{ message.name }} — {{ message.email }}</p>
+            <p>{{ message.message }}</p>
+            <small>{{ message.created_at }}</small>
+        </article>
+    {% else %}
+        <p>No messages received yet.</p>
+    {% endfor %}
+</body>
+</html>
